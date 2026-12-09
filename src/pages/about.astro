@@ -6,19 +6,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
 <BaseLayout
     title="About | Murilo Trevejo"
-    description="About Murilo Trevejo Lorem Ipsum"
+    description="About Murilo Trevejo — Computer Engineer, Software Engineer, Game Designer, and Artist based in São Paulo, Brazil."
 >
     <div class="stack gap-20">
         <main class="wrapper about">
             <Hero
                 title="About"
-                tagline="Thanks for stopping by. Read below to learn more about myself and my background."
+                tagline="Computer Engineer, Game Designer, and Artist based in São Paulo, Brazil."
             >
                 <img
-                    width="1553"
-                    height="873"
-                    src="/assets/at-work.jpg"
-                    alt="Murilo Trevejo at work with a colleague"
+                    width="1460"
+                    height="821"
+                    src="/assets/brasilia.jpg"
+                    alt="Murilo Trevejo standing next to a classic Volkswagen Brasília"
                 />
             </Hero>
 
@@ -26,43 +26,35 @@ import BaseLayout from "../layouts/BaseLayout.astro";
                 <h2 class="section-title">Background</h2>
                 <div class="content">
                     <p>
-                        Lorem ipsum dolor sit amet,{" "}
-                        <a href="https://astro.build/">Astro</a> makes people
-                        happy. Sed do eiusmod tempor incididunt ut labore et
-                        dolore magna aliqua. Proin nibh nisl condimentum id
-                        venenatis a condimentum vitae. Dapibus ultrices in
-                        iaculis nunc. Arcu odio ut sem nulla pharetra diam sit
-                        amet. Diam quis enim lobortis scelerisque fermentum dui
-                        faucibus in ornare.
+                        I'm a Computer Engineer based in São Paulo, Brazil,
+                        building full-stack software, low-latency Go and Python
+                        microservices, and GitOps-managed cloud infrastructure
+                        alongside web and mobile applications.
                     </p>
                     <p>
-                        Arcu dui vivamus arcu felis bibendum ut tristique et
-                        egestas. Eget gravida cum sociis natoque penatibus. Cras
-                        fermentum odio eu feugiat pretium nibh. Proin nibh nisl
-                        condimentum id venenatis. Porta nibh venenatis cras sed
-                        felis eget velit. Id diam vel quam elementum pulvinar
-                        etiam non.
-                    </p>
-                    <p>
-                        Ultrices tincidunt arcu non sodales neque sodales ut.
-                        Sed enim ut sem viverra aliquet eget sit amet. Lacus
-                        luctus accumsan tortor posuere ac ut consequat semper
-                        viverra. Viverra accumsan in nisl nisi scelerisque eu
-                        ultrices. In massa tempor nec feugiat nisl pretium
-                        fusce.
+                        Beyond engineering, I'm drawn to game design and pixel
+                        art—building indie prototypes with Godot and Aseprite
+                        and focusing on deliberate, hands-on craft.
                     </p>
                 </div>
             </section>
             <section>
                 <h2 class="section-title">Education</h2>
                 <div class="content">
-                    <p>Corporis voluptates tenetur laudantium.</p>
+                    <p>
+                        Computer Engineering — Faculdade Engenheiro Salvador
+                        Arena (FESA).
+                    </p>
                 </div>
             </section>
             <section>
                 <h2 class="section-title">Skills</h2>
                 <div class="content">
-                    <p>officia unde omnis</p>
+                    <p>
+                        Go, Python, TypeScript, React, Next.js, Astro,
+                        ConnectRPC &amp; Protobuf, PostgreSQL (PostGIS),
+                        Kubernetes (K3s), Flux GitOps, Godot, and Aseprite.
+                    </p>
                 </div>
             </section>
         </main>
@@ -99,6 +91,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     .content {
         grid-column: 2 / 4;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
     }
 
     .content :global(a) {

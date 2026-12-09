@@ -14,8 +14,6 @@ tags:
 
 ## Computational intelligence for corporate carpooling
 
-> Low car occupancy fuels urban congestion and emissions—yet carpooling adoption stalls without trust among commuters.
-
 <a href="https://carona.show">CaronaShow</a> is a web and mobile corporate carpooling platform developed as a Computer Engineering capstone project at Faculdade Engenheiro Salvador Arena (FESA), with its codebase publicly hosted on <a href="https://gitlab.com/caronashow">GitLab</a>. Restricted to verified institutional email domains, the platform replaces the friction of riding with strangers with a closed organizational network covering intelligent ride recommendations, ride requests and approvals, linked in-app chat, and gamification.
 
 To bridge transparency gaps in existing mobility platforms, CaronaShow exposes both its declared emission factors and an interactive step-by-step proof of concept at <a href="https://carona.show/map">carona.show/map</a>. Designed around Nielsen's heuristics and progressive disclosure, the interface keeps sensitive driver details hidden until a connection is accepted, supports women-only ride preferences within the organization, and enforces versioned LGPD consent workflows.

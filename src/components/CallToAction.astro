@@ -24,8 +24,9 @@ const { href } = Astro.props;
 		border-radius: 999rem;
 		overflow: hidden;
 		background: var(--gradient-accent-orange);
-		box-shadow: var(--shadow-md);
+		box-shadow: var(--shadow-cta);
 		white-space: nowrap;
+		transition: box-shadow var(--theme-transition);
 	}
 
 	@media (min-width: 20em) {
@@ -41,12 +42,16 @@ const { href } = Astro.props;
 		inset: 0;
 		pointer-events: none;
 		transition: background-color var(--theme-transition);
-		mix-blend-mode: overlay;
+	}
+
+	a:focus,
+	a:hover {
+		box-shadow: var(--shadow-cta-hover);
 	}
 
 	a:focus::after,
 	a:hover::after {
-		background-color: hsla(var(--gray-999-basis), 0.3);
+		background-color: hsla(0, 0%, 100%, 0.12);
 	}
 
 	@media (min-width: 50em) {

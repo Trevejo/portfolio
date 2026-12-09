@@ -16,11 +16,11 @@
 	--gray-999_40: hsla(var(--gray-999-basis), 0.4);
 	--gray-999: #ffffff;
 
-	--accent-light: #c561f6;
-	--accent-regular: #7611a6;
-	--accent-dark: #1c0056;
-	--accent-overlay: hsla(280, 89%, 67%, 0.33);
-	--accent-subtle-overlay: var(--accent-overlay);
+	--accent-light: #dc2626;
+	--accent-regular: #b91c1c;
+	--accent-dark: #7f1d1d;
+	--accent-overlay: hsla(0, 74%, 42%, 0.55);
+	--accent-subtle-overlay: hsla(0, 74%, 42%, 0.12);
 	--accent-text-over: var(--gray-999);
 
 	--link-color: var(--accent-regular);
@@ -38,8 +38,8 @@
 	);
 	--gradient-accent-orange: linear-gradient(
 		150deg,
-		#ca7879,
-		var(--accent-regular),
+		var(--accent-light),
+		var(--accent-regular) 52%,
 		var(--accent-dark)
 	);
 	--gradient-stroke: linear-gradient(180deg, var(--gray-900), var(--gray-700));
@@ -54,6 +54,12 @@
 	--shadow-lg:
 		0px 62px 25px rgba(9, 11, 17, 0.01), 0px 35px 21px rgba(9, 11, 17, 0.05),
 		0px 16px 16px rgba(9, 11, 17, 0.1), 0px 4px 9px rgba(9, 11, 17, 0.12);
+	--shadow-cta:
+		0px 12px 24px -6px rgba(153, 27, 27, 0.28),
+		0px 4px 10px -2px rgba(9, 11, 17, 0.12);
+	--shadow-cta-hover:
+		0px 16px 28px -6px rgba(153, 27, 27, 0.36),
+		0px 6px 12px -2px rgba(9, 11, 17, 0.16);
 
 	/* Text Sizes */
 	--text-sm: 0.875rem;
@@ -92,34 +98,42 @@
 	--gray-999-basis: 225, 31%, 5%;
 	--gray-999: #090b11;
 
-	--accent-light: #af1211;
-	--accent-regular: #e00000;
-	--accent-dark: #e00000;
-	--accent-overlay: hsla(11, 100%, 30%, 1);
-	--accent-subtle-overlay: hsla(7, 100%, 36%, 1);
+	--accent-light: #8b1212;
+	--accent-regular: #c81e1e;
+	--accent-dark: #e63939;
+	--accent-overlay: hsla(0, 70%, 42%, 0.7);
+	--accent-subtle-overlay: hsla(0, 74%, 45%, 0.25);
 	--accent-text-over: var(--gray-0);
 
 	--link-color: var(--accent-dark);
 
-	--gradient-stop-1: #cc000d;
+	--gradient-stop-1: #ef4444;
+	--gradient-stop-2: var(--accent-regular);
+	--gradient-stop-3: var(--accent-light);
 	--gradient-subtle: linear-gradient(150deg, var(--gray-900) 19%, var(--gray-999) 81%);
 	--gradient-accent-orange: linear-gradient(
 		150deg,
-		#ca7879,
-		var(--accent-regular),
+		#dc2626,
+		var(--accent-regular) 52%,
 		var(--accent-light)
 	);
 	--gradient-stroke: linear-gradient(180deg, var(--gray-600), var(--gray-800));
 
 	--shadow-sm:
-		0px 6px 3px rgba(255, 255, 255, 0.01), 0px 4px 2px rgba(255, 255, 255, 0.01),
-		0px 2px 2px rgba(255, 255, 255, 0.02), 0px 0px 1px rgba(255, 255, 255, 0.03);
+		0px 6px 3px rgba(0, 0, 0, 0.12), 0px 4px 2px rgba(0, 0, 0, 0.16),
+		0px 2px 2px rgba(0, 0, 0, 0.2), 0px 0px 1px rgba(0, 0, 0, 0.25);
 	--shadow-md:
-		0px 28px 11px rgba(255, 255, 255, 0.01), 0px 16px 10px rgba(255, 255, 255, 0.03),
-		0px 7px 7px rgba(255, 255, 255, 0.05), 0px 2px 4px rgba(255, 255, 255, 0.06);
+		0px 24px 12px rgba(0, 0, 0, 0.18), 0px 14px 10px rgba(0, 0, 0, 0.24),
+		0px 6px 7px rgba(0, 0, 0, 0.3), 0px 2px 4px rgba(0, 0, 0, 0.36);
 	--shadow-lg:
-		0px 62px 25px rgba(255, 255, 255, 0.01), 0px 35px 21px rgba(255, 255, 255, 0.05),
-		0px 16px 16px rgba(255, 255, 255, 0.1), 0px 4px 9px rgba(255, 255, 255, 0.12);
+		0px 48px 24px rgba(0, 0, 0, 0.22), 0px 28px 18px rgba(0, 0, 0, 0.28),
+		0px 12px 14px rgba(0, 0, 0, 0.36), 0px 4px 8px rgba(0, 0, 0, 0.44);
+	--shadow-cta:
+		0px 12px 24px -6px rgba(185, 28, 28, 0.32),
+		0px 4px 12px rgba(0, 0, 0, 0.55);
+	--shadow-cta-hover:
+		0px 16px 28px -6px rgba(220, 38, 38, 0.42),
+		0px 6px 16px rgba(0, 0, 0, 0.65);
 }
 
 html,

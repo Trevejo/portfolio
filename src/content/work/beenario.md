@@ -14,8 +14,6 @@ tags:
 
 ## Real-time multiplayer learning for binary conversions
 
-> Bees have two colors—black and yellow. A fitting metaphor for a game built around ones and zeros.
-
 Beenario (a.k.a. BinaryGame) is a web-based, real-time multiplayer educational game hosted publicly on <a href="https://gitlab.com/binarygame">GitLab</a>. Inspired by Kahoot, the platform helps students practice converting numbers between decimal and binary formats by turning study sessions into timed, head-to-head races where the fastest player to finish wins.
 
 From the ground up, the project was engineered around simplicity and minimal latency so every answer and leaderboard update feels instantaneous. Rather than relying on heavy JSON payloads, Beenario uses binary serialization and Protocol Buffers streaming over ConnectRPC to keep network overhead as small as possible during competitive matches.
